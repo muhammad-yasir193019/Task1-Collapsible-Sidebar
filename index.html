@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collapse Sidebar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+            <div class="logo-container">
+                <img src="Logo.PNG" alt="Elevoo-Pathways-Logo" class="logo">
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#" aria-label="Home"><i class="fas fa-home"></i><span>Home</span></a></li>
+                    <li><a href="#" aria-label="About"><i class="fas fa-user"></i><span>About</span></a></li>
+                    <li><a href="#" aria-label="Service"><i class="fas fa-cogs"></i><span>Service</span></a></li>
+                    <li><a href="#" aria-label="Contact"><i class="fas fa-envelope"></i><span>Contact</span></a></li>
+                    <li><a href="#" aria-label="Reviews"><i class="fas fa-star"></i><span>Reviews</span></a></li>
+                </ul>
+            </nav>
+
+            <button id="toggle-btn" aria-expanded="true" aria-label="Toggle sidebar">
+                <i class="fas fa-bars"></i>
+            </button>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

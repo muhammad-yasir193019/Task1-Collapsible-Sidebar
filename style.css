@@ -1,0 +1,139 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+    display: flex;
+}
+
+#sidebar{
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 225px;
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+.logo-container {
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+#sidebar img.logo{
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease;
+}
+
+#sidebar ul{
+    list-style: none;
+    padding: 0;
+}
+
+#sidebar li{
+    margin: 15px 0;
+}
+
+#sidebar a{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+#sidebar a:hover {
+    background: #34495e;
+}
+
+#sidebar a span {
+    transition: opacity 0.2s ease 0.1s;
+}
+
+#toggle-btn{
+   position: absolute;
+   bottom: 20px;
+   left: 20px;
+   cursor: pointer;
+   border-radius: 6px;
+   padding: 10px;
+   border: none;
+   background: #ecf0f1;
+   color: #34495e;
+   transition: all 0.3s ease;
+}
+
+#toggle-btn:hover {
+    background: #bdc3c7;
+}
+
+#sidebar.collapsed{
+    width: 70px;
+}
+
+#sidebar.collapsed .logo-container {
+    display: flex;
+    justify-content: center;
+}
+
+#sidebar.collapsed img.logo {
+    width: 30px;
+    height: 30px;
+}
+
+#sidebar.collapsed a span {
+    opacity: 0;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+#sidebar.collapsed #toggle-btn i {
+    transform: rotate(90deg);
+}
+
+@media (max-width: 768px) {
+    #sidebar {
+        width: 100%;
+        transform: translateX(-100%);
+    }
+    
+    #sidebar:not(.collapsed) {
+        transform: translateX(0);
+    }
+    
+    #sidebar.collapsed {
+        width: 100%;
+        transform: translateX(-100%);
+    }
+    
+    #toggle-btn {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        bottom: auto;
+        z-index: 1001;
+        background: #2c3e50;
+        color: white;
+    }
+    
+    #sidebar:not(.collapsed) + main {
+        margin-left: 0;
+    }
+}
+
+#toggle-btn:focus,
+#sidebar a:focus {
+    outline: 2px solid #3498db;
+    outline-offset: 2px;
+}
